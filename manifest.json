@@ -4,7 +4,7 @@
   "name": "북 허브",
   "description": "전자책·실물책·오디오북을 한 곳에서 관리하고, 다른 플러그인이 신뢰할 수 있는 검증 자료로 활용할 수 있게 한다.",
   "version": "0.1.0",
-  "category": "productivity",
+  "category": "media",
   "author": "AlphaFlow",
   "alphaflow_min_version": "0.1.0",
   "dependencies": {

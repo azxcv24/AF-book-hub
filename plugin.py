@@ -22,7 +22,7 @@ class Plugin(BasePlugin):
         "다른 플러그인이 신뢰할 수 있는 검증 자료로 활용할 수 있게 한다."
     )
     version = "0.1.0"
-    category = "productivity"
+    category = "media"
     author = "AlphaFlow"
     icon = "bi-book"
 
